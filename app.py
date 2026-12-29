@@ -487,7 +487,7 @@ if page == "Journey Planner":
             st.divider()
 
             st.markdown(
-                '<div class="section-heading">â­ Smart Departure Recommendations</div>',
+                '<div class="section-heading">🏆 Smart Departure Recommendations</div>',
                 unsafe_allow_html=True
             )
 
