@@ -487,7 +487,7 @@ if page == "Journey Planner":
             st.divider()
 
             st.markdown(
-                '<div class="section-heading">🏆 Smart Departure Recommendations</div>',
+                '<div class="section-heading">⭐ Smart Departure Recommendations</div>',
                 unsafe_allow_html=True
             )
 
@@ -519,7 +519,7 @@ if page == "Journey Planner":
                 top5["Predicted Travel Time"].round(2)
             )
 
-            st.markdown("### ðŸ† Top 5 departure times")
+            st.markdown("### 🏆  Top 5 departure times")
 
             st.dataframe(
                 top5,
